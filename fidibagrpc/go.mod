@@ -3,7 +3,7 @@ module github.com/fidiba-dev/fidiba-go/fidibagrpc
 go 1.24.0
 
 require (
-	github.com/fidiba-dev/fidiba-go v0.0.0
+	github.com/fidiba-dev/fidiba-go v0.1.0-rc.1
 	google.golang.org/grpc v1.80.0
 	google.golang.org/protobuf v1.36.11
 )
@@ -15,5 +15,3 @@ require (
 	golang.org/x/text v0.33.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260120221211-b8f7ae30c516 // indirect
 )
-
-replace github.com/fidiba-dev/fidiba-go => ../
